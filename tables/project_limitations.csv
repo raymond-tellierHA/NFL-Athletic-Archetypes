@@ -1,0 +1,19 @@
+Category,Limitation
+Sample Size,"The analytical sample contains 479 of 510 original players, with relatively small position-specific and archetype samples."
+Sample Selection,Coverage requirements may introduce selection effects by excluding players with incomplete measurements.
+Tracking Measurement,Tracking measurement units and recording protocols were not independently verified.
+Tracking Attempts,Recording quality checks do not establish official drill completion or performance time.
+Draft-Year Adjustment,Within-year adjustment may remove genuine between-class athletic differences along with measurement-related differences.
+Draft-Year Adjustment,Near-zero corrected Cramer's V does not establish complete independence from draft-year effects.
+Dimensionality,Tracking feature dimensions remain large relative to available player samples.
+Clustering,K-means produces partitions even when athletic characteristics form a continuum rather than distinct natural groups.
+Clustering Evaluation,Silhouette scores calculated in different feature spaces are not strictly comparable.
+Clustering Stability,Subsampling stability conditions on previously fitted preprocessing and does not refit the complete pipeline.
+Archetype Interpretation,Fourteen archetypes retain review flags. Archetype names are descriptive rather than independently verified football roles.
+Career Exposure,Exact career observation periods were not independently verified.
+Career Success,Career snaps measure professional utilization rather than direct football performance.
+Statistical Inference,"Small samples, skewed outcomes and multiple comparisons limit statistical power."
+Statistical Inference,Career association uncertainty does not fully incorporate clustering uncertainty.
+Experimental Comparison,Alternative archetype regressions do not directly isolate tracking effects conditional on traditional athletic measurements.
+Causation,Observed associations do not establish causal relationships.
+Generalization,Supervised out-of-sample career success prediction was outside the final project scope.

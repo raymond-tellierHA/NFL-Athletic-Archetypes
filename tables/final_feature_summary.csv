@@ -1,0 +1,16 @@
+Position,Experiment,Players,Traditional Features,Tracking Features,Total Selected Features,Representation,Model Dimensions,Clusters
+DB,A,111,9,0,9,PCA_80,4,3
+DB,B2,111,0,73,73,Standardized,73,2
+DB,C2,111,9,73,82,Balanced_PCA_95,36,3
+DL,A,113,7,0,7,PCA_80,3,3
+DL,B2,113,0,68,68,PCA_95,31,2
+DL,C2,113,7,68,75,Balanced_PCA_90,23,2
+OL,A,120,7,0,7,PCA_80,4,2
+OL,B2,120,0,44,44,PCA_90,20,2
+OL,C2,120,7,44,51,Balanced_PCA_95,27,2
+TE,A,38,9,0,9,PCA_80,5,2
+TE,B2,38,0,70,70,PCA_80,14,2
+TE,C2,38,9,70,79,Balanced,79,2
+WR,A,97,8,0,8,PCA_95,7,2
+WR,B2,97,0,132,132,PCA_80,29,2
+WR,C2,97,8,132,140,Balanced_PCA_80,22,2

@@ -1,0 +1,28 @@
+Validation Check,Passed
+Original Players Preserved,True
+Analytical Player Count Valid,True
+Primary Model Count Valid,True
+Final Archetype Count Valid,True
+Combined Archetype Count Valid,True
+Assignment Count Valid,True
+Unique Player-Experiment Assignments,True
+All Archetypes Named,True
+Archetype Identifiers Unique,True
+Career Integration Complete,True
+Primary Career Outcomes Available,True
+Primary Regression Models Available,True
+Research Questions Evaluated,True
+Section 7 Validation Passed,True
+Section 8 Validation Passed,True
+Career Outcomes Excluded From Clustering,True
+DB Experimental Samples Match,True
+DL Experimental Samples Match,True
+OL Experimental Samples Match,True
+TE Experimental Samples Match,True
+WR Experimental Samples Match,True
+Original Athletic Features Preserved,True
+Original Archetype Catalog Preserved,True
+Original Archetype Assignments Preserved,True
+Exported Files Exist,True
+Exported Files Nonempty,True
+Exported File Fingerprints Valid,True

@@ -1,0 +1,6 @@
+Position,Players,Highest Adjusted R2 Experiment,Highest Adjusted R2 Improvement,Lowest BIC Experiment,Significant Primary Models,Highest C2 Archetype,Highest C2 Mean Percentile,Lowest C2 Archetype,Lowest C2 Mean Percentile,C2 Percentile Difference
+DB,111,C2,0.026491317735069853,B2,0,Compact Speed-Explosive DB,58.10906319290466,"Moderate-Frame, Lower-Speed DB",44.03858109975132,14.070482093153338
+DL,113,B2,0.010698984492230168,B2,0,Explosive Mobile DL,51.710464015151516,Mass-Oriented DL,47.76592455163884,3.944539463512676
+OL,120,A,0.017944793858808428,A,0,Shorter-Reach OL,50.70618740527207,Long-Frame Heavy OL,48.735431855675586,1.9707555495964826
+TE,38,B2,0.005799990377828967,B2,0,Explosive Movement TE,52.03125,Lower-Burst TE,49.0625,2.96875
+WR,97,B2,0.06158120363872144,B2,0,Compact Sprint-Speed WR,55.541196741854634,Large-Frame WR,46.431093623890234,9.1101031179644
