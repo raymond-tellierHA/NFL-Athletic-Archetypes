@@ -1,0 +1,22 @@
+# Input data
+data/*
+!data/README.md
+
+# Generated and archived outputs
+outputs/
+preview/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.vscode/
+*.pem
+*.key
